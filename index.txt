@@ -1,0 +1,8 @@
+Q1: What is Java?
+A: Java is a programming language.
+
+Q2: What is JVM?
+A: JVM executes Java programs.
+
+Q3: What is OOP?
+A: Object Oriented Programming concept.
